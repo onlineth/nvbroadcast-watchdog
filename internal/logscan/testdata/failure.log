@@ -1,0 +1,26 @@
+[2026-11-25 21:25:24.449] [info]  Processor | Received notification for active GPU device removed.
+[2026-11-25 21:25:24.557] [info]  Renderer | Local effects to disable due to unavailbility of GPU | Effects :  {}
+[2026-11-25 21:25:24.558] [info]  Renderer | Local effects to disable due to unavailbility of GPU | Effects :  {
+  microphoneNoiseRemoval: { enabled: true, value: { strength: 1, defaultStrength: 1 } },
+  microphoneEchoCancellation: { enabled: true, value: { strength: 1, defaultStrength: 1 } }
+}
+[2026-11-25 21:25:24.567] [info]  Renderer | Local effects to disable due to unavailbility of GPU | Effects :  {}
+[2026-11-25 21:25:24.572] [warn]  Renderer | Undefined type quaried for getting effect list
+[2026-11-25 21:25:24.572] [warn]  Renderer | Undefined type quaried for getting effect list
+[2026-11-25 21:25:24.573] [info]  Renderer | Number of local effect enabled before quiting app -  2
+[2026-11-25 21:25:24.616] [info]  Renderer | Processor | Received notification from core for event : 16
+[2026-11-25 21:25:24.617] [info]  Renderer | Event undefined
+[2026-11-25 21:25:24.617] [info]  Processor | Received notification for active GPU device removed.
+[2026-11-25 21:25:24.617] [info]  Renderer | Ignoring duplicate active GPU device removed notification.
+[2026-11-25 21:26:46.680] [info]  Renderer | Processor | Received notification from core for event : 26
+[2026-11-25 21:26:46.680] [info]  Renderer | Event undefined
+[2026-11-25 21:26:46.681] [info]  Renderer | Audio model running error
+[2026-11-25 21:26:46.693] [info]  Renderer | Posting  notification | status:  0  | notification_lvl:  OS_level  | isAppVisible:  false  | msg:  Functionality failed, restart the app.  |  10000
+[2026-11-25 21:26:58.690] [info]  Renderer | Updating camera streaming state on page :  audio  preview state :  false
+[2026-11-25 21:26:58.690] [info]  Renderer | stopping stream as no camera is selected
+[2026-11-25 21:26:58.691] [info]  Renderer | Audio indicator state cleanup done
+[2026-11-25 21:26:58.692] [info]  Renderer | Starting audio indicator for device id:  REDACTED
+[2026-11-25 21:26:58.692] [info]  Renderer | Stopping virtual camera stream
+[2026-11-25 21:26:58.692] [info]  Renderer | No camera stream available to stop 
+[2026-11-25 21:26:58.810] [info]  Renderer | Stopping audio indicator
+[2026-11-25 21:26:58.811] [info]  Renderer | Audio indicator state cleanup done

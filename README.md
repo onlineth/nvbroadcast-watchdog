@@ -1,0 +1,48 @@
+<img src="assets/icon/icon.svg" width="64" align="right" alt="">
+
+# nvbroadcast-watchdog
+
+A small Windows tray app that keeps [NVIDIA Broadcast](https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/) running. It restarts Broadcast when it isn't running or when its log reports `Functionality failed, restart the app`.
+
+Not affiliated with NVIDIA.
+
+## Install
+
+```powershell
+winget install onlineth.NvBroadcastWatchdog
+```
+
+Or download the `.exe` from [Releases](https://github.com/onlineth/nvbroadcast-watchdog/releases).
+
+## Usage
+
+Run it once; it starts with Windows from then on. Click the tray icon for:
+
+- **Restart Broadcast now**
+- **Pause watching** / **Resume watching**. Watching also pauses itself after 3 restarts in 15 minutes.
+- **Start with Windows**
+- **Exit**
+
+The log is at `%LOCALAPPDATA%\nvbroadcast-watchdog\watchdog.log`.
+
+Flags: `--once` (single check), `--dry-run` (detect only), `--version`.
+
+## Verify a download
+
+```sh
+gh attestation verify nvbroadcast-watchdog_<version>_windows_amd64.exe -R onlineth/nvbroadcast-watchdog
+```
+
+## Build
+
+Every push to `main` is tested, tagged with the next patch version, built with GoReleaser, attested and released.
+
+Local snapshot build:
+
+```sh
+docker run --rm -v "$PWD":/src -w /src goreleaser/goreleaser release --snapshot --clean
+```
+
+## License
+
+[MIT](LICENSE)

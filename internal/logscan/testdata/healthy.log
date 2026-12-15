@@ -1,0 +1,25 @@
+[2026-11-17 21:25:49.627] [info]  Starting renderer process log
+[2026-11-17 21:25:49.819] [info]  Initial theme :  1
+[2026-11-17 21:25:49.898] [info]  Renderer | Showing GPU utilization indicator =  false
+[2026-11-17 21:25:49.899] [info]  Renderer | Showing system notifications =  false
+[2026-11-17 21:25:49.900] [info]  Applied theme to document: dark currentTheme: 1 theme: 1
+[2026-11-17 21:25:49.926] [info]  Currently observed Windows auto-launch value:  true
+[2026-11-17 21:25:49.927] [info]  Renderer | Enabled per stat option:  false
+[2026-11-17 21:25:49.928] [info]  Renderer | Processor | Applying telemetry consent | functional :  false
+[2026-11-17 21:25:50.242] [info]  Renderer | Processor | Telemetry consent applied
+[2026-11-17 21:25:50.286] [info]  Renderer | No app update available
+[2026-11-17 21:25:56.429] [warn]  Renderer | Processor | Received core initialization status from main :  0
+[2026-11-17 21:25:56.440] [info]  maxine-core-comm CORE_EVENT_GET_SUBSCRIBED_EFFECT camera
+[2026-11-17 21:25:56.456] [info]  Received callback from core for event  CORE_EVENT_GET_SUBSCRIBED_EFFECT
+[2026-11-17 21:25:56.460] [info]  Processor | received subscribed event data
+[2026-11-17 21:25:56.465] [info]  Processor | capabilities received from core | total effects :  15
+[2026-11-17 21:25:56.524] [warn]  Value for window capping  { CloudEffectCap: 10, LocalEffectCap: 10, TotalEffectCap: 20 }
+[2026-11-17 21:25:56.532] [info]  maxine-core-comm CORE_EVENT_VALIDATE_EFFECT_COMBINATION 
+[2026-11-17 21:25:56.538] [info]  maxine-core-comm CORE_EVENT_DETECT_DEVICE camera
+[2026-11-17 21:25:56.554] [info]  Received callback from core for event  CORE_EVENT_DETECT_DEVICE
+[2026-11-17 21:25:56.614] [info]  Renderer | Disable system tray option for  microphone  since no device available | status:  false
+[2026-11-17 21:25:56.646] [info]  Renderer | Disable system tray option for  speaker  since no device available | status:  false
+[2026-11-17 21:25:56.649] [info]  Renderer | Disable system tray option for  camera  since no device available | status:  false
+[2026-11-17 21:25:56.651] [info]  Device detection complete for  camera
+[2026-11-17 21:25:56.780] [info]  Renderer | streaming  camera  device is hot unplugged/plugged
+[2026-11-17 21:25:56.781] [info]  Renderer | finding next preferred device

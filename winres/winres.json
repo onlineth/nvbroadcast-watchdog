@@ -1,0 +1,35 @@
+{
+  "RT_GROUP_ICON": {
+    "APP": { "0000": "../assets/icon/icon.ico" },
+    "PAUSED": { "0000": "../assets/icon/icon-paused.ico" }
+  },
+  "RT_MANIFEST": {
+    "#1": {
+      "0409": {
+        "identity": {},
+        "description": "NVIDIA Broadcast Watchdog",
+        "minimum-os": "win10",
+        "execution-level": "as invoker",
+        "dpi-awareness": "per monitor v2",
+        "use-common-controls-v6": true
+      }
+    }
+  },
+  "RT_VERSION": {
+    "#1": {
+      "0000": {
+        "fixed": { "file_version": "0.0.0.0", "product_version": "0.0.0.0" },
+        "info": {
+          "0409": {
+            "CompanyName": "onlineth",
+            "FileDescription": "NVIDIA Broadcast Watchdog",
+            "InternalName": "nvbroadcast-watchdog",
+            "LegalCopyright": "MIT License",
+            "OriginalFilename": "nvbroadcast-watchdog.exe",
+            "ProductName": "nvbroadcast-watchdog"
+          }
+        }
+      }
+    }
+  }
+}
