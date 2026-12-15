@@ -6,11 +6,9 @@ import (
 	"testing"
 )
 
-var patterns = []string{"Audio model running error", "Functionality failed, restart the app"}
-
 func TestFixtures(t *testing.T) {
 	for name, want := range map[string]bool{"failure.log": true, "healthy.log": false} {
-		s := &Scanner{Patterns: patterns}
+		s := &Scanner{Patterns: FailurePatterns}
 		got, err := s.Scan(filepath.Join("testdata", name))
 		if err != nil || got != want {
 			t.Errorf("%s: got %v, %v; want %v", name, got, err, want)
@@ -20,7 +18,7 @@ func TestFixtures(t *testing.T) {
 
 func TestSplitAcrossReads(t *testing.T) {
 	path := filepath.Join(t.TempDir(), "r.log")
-	s := &Scanner{Patterns: patterns}
+	s := &Scanner{Patterns: FailurePatterns}
 	write := func(data string, flag int) {
 		f, err := os.OpenFile(path, flag|os.O_CREATE|os.O_WRONLY, 0o644)
 		if err != nil {

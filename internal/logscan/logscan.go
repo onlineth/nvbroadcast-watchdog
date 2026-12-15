@@ -7,6 +7,9 @@ import (
 	"strings"
 )
 
+// FailurePatterns are the lines NVIDIA Broadcast logs when its audio effects fail.
+var FailurePatterns = []string{"Audio model running error", "Functionality failed, restart the app"}
+
 // Scanner remembers its read offset so each Scan only reads new bytes.
 type Scanner struct {
 	Patterns []string

@@ -19,8 +19,6 @@ const (
 	window       = 15 * time.Minute
 )
 
-var patterns = []string{"Audio model running error", "Functionality failed, restart the app"}
-
 type command int
 
 const (
@@ -44,7 +42,7 @@ func newWatchdog(dry bool) *watchdog {
 	return &watchdog{
 		dry:     dry,
 		started: time.Now(),
-		scanner: logscan.Scanner{Patterns: patterns},
+		scanner: logscan.Scanner{Patterns: logscan.FailurePatterns},
 		failed:  map[string]bool{},
 		handled: map[string]bool{},
 		cmds:    make(chan command, 4),
