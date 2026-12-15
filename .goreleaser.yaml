@@ -36,26 +36,3 @@ changelog:
   use: github
   filters:
     exclude: ["^docs", "README"]
-
-# Opens a PR to microsoft/winget-pkgs; skipped until the WINGET_TOKEN secret exists.
-winget:
-  - name: NvBroadcastWatchdog
-    publisher: onlineth
-    package_identifier: onlineth.NvBroadcastWatchdog
-    short_description: Keeps NVIDIA Broadcast running and restarts it when it fails.
-    license: MIT
-    homepage: https://github.com/onlineth/nvbroadcast-watchdog
-    publisher_url: https://github.com/onlineth
-    tags: [nvidia, broadcast, watchdog, tray]
-    skip_upload: '{{ if eq (envOrDefault "WINGET_TOKEN" "") "" }}true{{ end }}'
-    repository:
-      owner: onlineth
-      name: winget-pkgs
-      branch: "onlineth.NvBroadcastWatchdog-{{ .Version }}"
-      token: "{{ .Env.WINGET_TOKEN }}"
-      pull_request:
-        enabled: true
-        base:
-          owner: microsoft
-          name: winget-pkgs
-          branch: master
