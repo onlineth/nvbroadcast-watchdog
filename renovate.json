@@ -7,5 +7,20 @@
   ],
   "postUpdateOptions": [
     "gomodTidy"
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/^\\.github/workflows/ci\\.yml$/",
+        "/^README\\.md$/"
+      ],
+      "matchStrings": [
+        "version: (?<currentValue>v[\\d.]+) # renovate: goreleaser",
+        "goreleaser/goreleaser:(?<currentValue>v[\\d.]+)"
+      ],
+      "depNameTemplate": "goreleaser/goreleaser",
+      "datasourceTemplate": "github-releases"
+    }
   ]
 }

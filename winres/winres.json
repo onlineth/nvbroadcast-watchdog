@@ -24,7 +24,7 @@
             "CompanyName": "onlineth",
             "FileDescription": "NVIDIA Broadcast Watchdog",
             "InternalName": "nvbroadcast-watchdog",
-            "LegalCopyright": "MIT License",
+            "LegalCopyright": "Copyright (c) 2026 Thomas Hein",
             "OriginalFilename": "nvbroadcast-watchdog.exe",
             "ProductName": "nvbroadcast-watchdog"
           }

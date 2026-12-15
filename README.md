@@ -35,12 +35,18 @@ gh attestation verify nvbroadcast-watchdog_<version>_windows_amd64.exe -R online
 
 ## Build
 
-Every push to `main` is tested, tagged with the next patch version, built with GoReleaser, attested and released.
+Every push and PR is tested. Pushes to `main` that change code or build files are tagged with the next patch version, built with GoReleaser, attested and released.
 
 Local snapshot build:
 
 ```sh
-docker run --rm -v "$PWD":/src -w /src goreleaser/goreleaser release --snapshot --clean
+docker run --rm -v "$PWD":/src -w /src goreleaser/goreleaser:v2.20.6 release --snapshot --clean
+```
+
+Regenerate the icons after editing the SVGs:
+
+```sh
+docker run --rm -v "$PWD":/src -w /src ghcr.io/astral-sh/uv:0.9.30-python3.13-bookworm-slim uv run assets/icon/build.py
 ```
 
 ## License
