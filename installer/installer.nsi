@@ -9,6 +9,7 @@ Unicode true
 Name "${NAME}"
 OutFile "${OUT}"
 InstallDir "$LOCALAPPDATA\Programs\${APP}"
+InstallDirRegKey HKCU "${UNINST}" "InstallLocation" ; upgrades reuse the previous folder
 RequestExecutionLevel user
 SetCompressor /SOLID lzma
 
