@@ -17,6 +17,9 @@ var (
 )
 
 func versionString() string {
+	if version == "dev" {
+		return "dev"
+	}
 	return "v" + version + " (" + commit + ")"
 }
 
