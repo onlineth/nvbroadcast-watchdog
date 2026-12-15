@@ -14,6 +14,9 @@ builds:
     ldflags:
       - -H windowsgui -s -w -X main.version={{ .Version }} -X main.commit={{ .ShortCommit }}
     mod_timestamp: "{{ .CommitTimestamp }}"
+    hooks:
+      post:
+        - makensis -NOCD -V2 -DVERSION={{ .Version }} -DVERSION4={{ .Major }}.{{ .Minor }}.{{ .Patch }}.0 -DEXE={{ .Path }} -DOUT=dist/{{ .ProjectName }}_{{ .Version }}_windows_amd64_setup.exe installer/installer.nsi
 
 archives:
   - formats: [binary]
@@ -22,6 +25,12 @@ archives:
 checksum:
   name_template: checksums.txt
   algorithm: sha256
+  extra_files:
+    - glob: dist/*_setup.exe
+
+release:
+  extra_files:
+    - glob: dist/*_setup.exe
 
 changelog:
   use: github

@@ -17,7 +17,7 @@
       ],
       "matchStrings": [
         "version: (?<currentValue>v[\\d.]+) # renovate: goreleaser",
-        "goreleaser/goreleaser:(?<currentValue>v[\\d.]+)"
+        "goreleaser/goreleaser(?:/v2@|:)(?<currentValue>v[\\d.]+)"
       ],
       "depNameTemplate": "goreleaser/goreleaser",
       "datasourceTemplate": "github-releases"

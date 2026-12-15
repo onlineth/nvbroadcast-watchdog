@@ -12,7 +12,7 @@ Not affiliated with NVIDIA.
 winget install onlineth.NvBroadcastWatchdog
 ```
 
-Or download the `.exe` from [Releases](https://github.com/onlineth/nvbroadcast-watchdog/releases).
+Or download from [Releases](https://github.com/onlineth/nvbroadcast-watchdog/releases): `..._setup.exe` (per-user installer with Start menu entry and uninstaller) or the standalone `.exe`.
 
 ## Usage
 
@@ -40,7 +40,9 @@ Every push and PR is tested. Pushes to `main` that change code or build files ar
 Local snapshot build:
 
 ```sh
-docker run --rm -v "$PWD":/src -w /src goreleaser/goreleaser:v2.20.6 release --snapshot --clean
+docker run --rm -v "$PWD":/src -w /src golang:1.27-bookworm sh -c \
+  'apt-get update -q && apt-get install -y -q nsis && git config --global --add safe.directory /src &&
+   go run github.com/goreleaser/goreleaser/v2@v2.20.6 release --snapshot --clean'
 ```
 
 Regenerate the icons after editing the SVGs:
