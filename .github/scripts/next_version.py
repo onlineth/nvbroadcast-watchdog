@@ -6,7 +6,7 @@
 import fnmatch
 import subprocess
 
-RELEASE_FILES = ["*.go", "go.mod", "go.sum", "winres/*", "assets/icon/*.ico", ".goreleaser.yaml"]
+RELEASE_FILES = ["*.go", "go.mod", "go.sum", "winres/*", "installer/*", "assets/icon/*.ico", ".goreleaser.yaml"]
 
 
 def git(*args: str) -> str:
