@@ -52,7 +52,7 @@ winget:
       owner: onlineth
       name: winget-pkgs
       branch: "onlineth.NvBroadcastWatchdog-{{ .Version }}"
-      token: '{{ envOrDefault "WINGET_TOKEN" "" }}'
+      token: "{{ .Env.WINGET_TOKEN }}"
       pull_request:
         enabled: true
         base:
