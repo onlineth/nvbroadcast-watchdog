@@ -42,7 +42,7 @@ Local snapshot build:
 ```sh
 docker run --rm -v "$PWD":/src -w /src golang:1.27-bookworm sh -c \
   'apt-get update -q && apt-get install -y -q nsis && git config --global --add safe.directory /src &&
-   go run github.com/goreleaser/goreleaser/v2@v2.20.6 release --snapshot --clean'
+   go run github.com/goreleaser/goreleaser/v2@v2.20.7 release --snapshot --clean'
 ```
 
 Regenerate the icons after editing the SVGs:
